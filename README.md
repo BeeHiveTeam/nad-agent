@@ -1,8 +1,8 @@
 # nad-agent
 
-**A 100% local AI agent with its own gasless, self-custodial wallet on Monad — powered end-to-end by Tether's stack (QVAC + WDK).**
+A command-line wallet assistant for Monad with on-device inference and a self-custodial wallet.
 
-No cloud. No API keys for the model. No gas for the user. You type in natural language, a model running *on your machine* decides what to do, you confirm, and the transaction settles on Monad — sponsored by a paymaster so the wallet pays zero gas.
+You can check an address or balance and review a transfer before confirming it. Without a Pimlico API key, the default mode simulates transfers. For live transfers, the configured mode determines whether a paymaster sponsors the fee or the wallet pays in MON. The diagram shows the sponsored flow.
 
 ```
 you ──▶ QVAC (local LLM, on-device) ──▶ picks a wallet action ──▶ you confirm
